@@ -1,9 +1,9 @@
 import { StyleSheet, Text, View } from "react-native";
 
-export default function Index() {
+export default function About() {
   return (
     <View style={styles.container}>
-      <Text style={styles.text}>Home Screen...</Text>
+      <Text style={styles.text}>About Screen...</Text>
     </View>
   );
 }
